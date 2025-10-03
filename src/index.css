@@ -1,3 +1,5 @@
+@@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap'); 
+@import url('https://fonts.googleapis.com/css2?family=Inria+Serif:wght@400;700&display=swap');
 @import "tailwindcss"; /* Importa todas as utilidades do TailwindCSS */
 /* ==============================
    Paleta de cores personalizada (Lunysse v2)
@@ -23,7 +25,7 @@
   src: url('/fonts/IntroRust.woff2') format('woff2');
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Inria+Serif:wght@400;700&display=swap');
+
 
 /* ==============================
    Estilo global
@@ -73,6 +75,11 @@ h4, h5, h6 {
 .ring-dark { --tw-ring-color: var(--color-dark); }
 .ring-accent { --tw-ring-color: var(--color-accent); }
 .ring-light { --tw-ring-color: var(--color-light); }
+
+
+body {
+  font-family: 'Oswald', 'Nunito', 'Roboto', sans-serif; /* Fontes */
+  font-weight: 500; /* Peso médio */}
 
 /* ==============================
    Efeitos de hover (interação)

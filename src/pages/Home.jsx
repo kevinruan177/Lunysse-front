@@ -4,7 +4,10 @@ import mindsethome from "../assets/mindsethome.png";
 
 export const Home = () => {
   return (
-    <div className="w-full min-h-screen flex flex-col bg-white px-8 py-12">
+    <div className="w-full min-h-screen flex flex-col bg-white px-8 py-12 font"
+      
+                style={{ fontFamily: '"Oswald", serif' }}>
+ 
       {/* Título principal */}
       <h1 className="text-6xl md:text-7xl font-extrabold text-dark text-center mb-16 leading-tight">
         VOCÊ <br />
